@@ -1,0 +1,59 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Lumo",
+  "version": "0.1.11",
+  "identifier": "com.lumo.app",
+  "build": {
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "pnpm -C ../../apps/web build && pnpm -C ../../apps/server build && node ./src-tauri/scripts/prepare-sidecar.mjs",
+    "frontendDist": "../../../apps/web/dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "recording-bar",
+        "title": "Lumo",
+        "url": "/",
+        "width": 400,
+        "height": 350,
+        "decorations": false,
+        "alwaysOnTop": true,
+        "skipTaskbar": true,
+        "resizable": false,
+        "contentProtected": true,
+        "transparent": true
+      }
+    ],
+    "security": {
+      "csp": null,
+      "assetProtocol": {
+        "enable": true,
+        "scope": ["**"]
+      }
+    }
+  },
+  "bundle": {
+    "active": true,
+    "createUpdaterArtifacts": true,
+    "targets": "all",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "resources": [],
+    "externalBin": [
+      "binaries/lumo-server"
+    ]
+  },
+  "plugins": {
+    "updater": {
+      "pubkey": "REPLACE_WITH_TAURI_UPDATER_PUBKEY",
+      "endpoints": [
+        "https://example.com/tauri/latest.json"
+      ]
+    }
+  }
+}

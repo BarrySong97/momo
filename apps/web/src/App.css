@@ -1,0 +1,13 @@
+@import "@lumo/ui/styles";
+
+
+/* Tauri window drag region */
+*[data-tauri-drag-region] {
+  -webkit-app-region: drag;
+  app-region: drag;
+}
+
+*[data-tauri-no-drag-region] {
+  -webkit-app-region: no-drag;
+  app-region: no-drag;
+}

@@ -1,0 +1,19 @@
+{
+  "name": "@lumo/desktop",
+  "private": true,
+  "version": "0.1.11",
+  "type": "module",
+  "scripts": {
+    "dev": "tauri dev",
+    "dev:tauri": "tauri dev",
+    "build": "tauri build",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@lumo/web": "workspace:*",
+    "@lumo/shared": "workspace:*"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2"
+  }
+}

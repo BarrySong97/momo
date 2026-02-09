@@ -1,0 +1,71 @@
+{
+  "name": "@lumo/web",
+  "private": true,
+  "version": "0.1.11",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "router:generate": "tsr generate",
+    "typecheck": "pnpm run router:generate && tsc --noEmit"
+  },
+  "exports": {
+    ".": "./src/main.tsx"
+  },
+  "dependencies": {
+    "@base-ui/react": "^1.1.0",
+    "@dnd-kit/core": "^6.3.1",
+    "@dnd-kit/sortable": "^10.0.0",
+    "@dnd-kit/utilities": "^3.2.2",
+    "@fontsource-variable/inter": "^5.2.8",
+    "@hookform/resolvers": "^5.2.2",
+    "@lumo/api": "workspace:*",
+    "@lumo/db": "workspace:*",
+    "@lumo/shared": "workspace:*",
+    "@lumo/ui": "workspace:*",
+    "@orpc/client": "catalog:",
+    "@orpc/tanstack-query": "catalog:",
+    "@tailwindcss/vite": "^4.1.17",
+    "@tanstack/react-query": "catalog:",
+    "@tanstack/react-router": "^1.158.4",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "cmdk": "^1.1.1",
+    "date-fns": "^4.1.0",
+    "fractional-indexing": "^3.2.0",
+    "immer": "^11.1.3",
+    "lucide-react": "catalog:",
+    "next-themes": "^0.4.6",
+    "react": "catalog:",
+    "react-day-picker": "^9.13.0",
+    "react-dom": "catalog:",
+    "react-hook-form": "^7.62.0",
+    "shadcn": "^3.7.0",
+    "sonner": "^2.0.7",
+    "tailwind-merge": "catalog:",
+    "tailwindcss": "catalog:",
+    "tw-animate-css": "catalog:",
+    "uuid": "^13.0.0",
+    "zod": "catalog:",
+    "zustand": "^5.0.10"
+  },
+  "devDependencies": {
+    "@tanstack/router-cli": "^1.158.4",
+    "@tanstack/router-plugin": "^1.158.4",
+    "@testing-library/react": "^16.3.0",
+    "@types/node": "catalog:",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "@types/uuid": "^11.0.0",
+    "@vitejs/plugin-react": "^4.6.0",
+    "typescript": "catalog:",
+    "vite": "^7.0.4"
+  },
+  "optionalDependencies": {
+    "@tauri-apps/api": "^2",
+    "@tauri-apps/plugin-opener": "^2",
+    "@tauri-apps/plugin-process": "^2",
+    "@tauri-apps/plugin-updater": "^2"
+  }
+}
